@@ -1,5 +1,5 @@
 A python remake of the game Buckshot Roulette.
-https://en.wikipedia.org/wiki/Buckshot_Roulette
+See https://en.wikipedia.org/wiki/Buckshot_Roulette for more info.
 
 ## How to Play
 
