@@ -10,6 +10,6 @@ Your goal is to survive.
 
 ## How to Run
 
-Download the code
-Open the folder
-Run the code
+1) Download the code
+2) Open the folder
+3) Run the code
