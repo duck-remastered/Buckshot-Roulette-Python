@@ -121,6 +121,7 @@ class Player:
     def get_cuffed(self):
         self.cuffed = True
 
+#work in progress
 class Dealer_wip:
     name: str
     def __init__(self):
